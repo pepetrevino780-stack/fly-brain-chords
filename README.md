@@ -2,6 +2,8 @@
 
 *A project by Jose Luis Treviño*
 
+**[Play the chords to the 3D fly](https://pepetrevino780-stack.github.io/fly-brain-chords/)**
+
 I sent recordings of my guitar through the real wiring of a fruit fly's brain to see if it helps a computer recognize chords. **It didn't**, and this page explains why.
 
 ![Chart: fly wiring, random wiring and no fly score almost the same at every noise level](results.png)
