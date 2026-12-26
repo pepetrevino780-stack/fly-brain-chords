@@ -52,7 +52,9 @@ I haven't tested these explanations yet.
 
 ## What I learned
 
-This was pretty small scale, but what amazed me the most was the capabilities of a machine learning algorithm compared to a replicated adult fruit fly. They're similar but a tad different, with different variables, and for math to have those capabilities is just amazing.
+I thought the fly was going to make a big difference, like getting 100% while the others got around 80%. It was honestly frustrating when the three lines came out the same. But it also amazed me that a simple model, which is just math, could do as well as one using the wiring of 2,000 real fly neurons.
+
+Next time, I would use a bigger data sample and more complex inputs that fit the fly's neurons better, like how the sound changes over time instead of 12 averaged numbers.
 
 ## Limits
 
