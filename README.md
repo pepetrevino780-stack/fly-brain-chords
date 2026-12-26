@@ -48,7 +48,7 @@ The differences are too small to mean anything: one strum is worth about 2%. The
 - **The task is simple at low noise.** The basic model already gets almost everything right, so there is no room to improve.
 - **The brain wasn't built for this.** It evolved for things like flight, smell and mating, not guitar chords. I also picked the most connected neurons, not the ones flies use to hear.
 
-I haven't tested these explanations yet.
+I tested the first one in Experiment 2, below. Giving the wiring the timing did not make it win.
 
 ## Experiment 2: who recognizes the chord first?
 
@@ -63,11 +63,28 @@ I haven't tested these explanations yet.
 - Tested with no noise and with noise at 8x the guitar's volume.
 - Score: how much sound each version needs to reach, and stay above, 90% correct with no noise and 70% correct with noise.
 
+### What happened
+
+![Chart: chords named correctly as each version hears more of the strum, with and without noise](results-speed.png)
+
+| Sound needed to reach the goal | Fly wiring | Random wiring | No fly |
+|---|---|---|---|
+| No noise (90% correct) | 0.19 s | 0.19 s | 0.33 s |
+| Noise at 8x (70% correct) | never | never | 0.46 s |
+
+**My prediction was mostly wrong.**
+
+- **The fly tied with random wiring.** All 10 random wirings needed the same 0.19 seconds, so the fly's design made no difference.
+- **With no noise, the fly beat "no fly", but by a single strum.** "No fly" also reached 90% at 0.19 seconds, then dropped one strum below it at 0.28 seconds. That is too close to count as a real win.
+- **With noise, "no fly" won easily.** Averaging many slices cancels the noise out. The wiring scored about the same as a version that only hears the latest slice, so it seems to forget the earlier ones too quickly.
+
+This tests one simple way of running the wiring. A version with slower neurons might remember more.
+
 ## What I learned
 
 I thought the fly was going to make a big difference, like getting 100% while the others got around 80%. It was honestly frustrating when the three lines came out the same. But it also amazed me that a simple model, which is just math, could do as well as one using the wiring of 2,000 real fly neurons.
 
-Next time, I would use a bigger data sample and more complex variables that fit the fly's neurons better. I would also measure more than accuracy, like how much of a strum each version needs to hear before it recognizes the chord.
+Next time, I would use a bigger data sample and more complex variables that fit the fly's neurons better. I also wanted to measure more than accuracy, like how much of a strum each version needs to hear before it recognizes the chord, so that became Experiment 2.
 
 ## Limits
 
@@ -83,11 +100,11 @@ This project was built with AI-assisted development. I came up with the idea, ma
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pepetrevino780-stack/fly-brain-chords/blob/main/fly-brain-chords.ipynb)
 
-Click the badge, then **Runtime > Run all**. It downloads the strums and the fly's wiring by itself and takes a few minutes.
+Click the badge, then **Runtime > Run all**. It downloads the strums and the fly's wiring by itself and takes around 10 minutes.
 
 ## What's in here
 
-- `fly-brain-chords.ipynb`: the whole experiment, with its results
+- `fly-brain-chords.ipynb`: both experiments, with their results
 - `clips/`: my 104 guitar strums
 - `docs/`: an interactive 3D page where you can play the chords to the fly
 
