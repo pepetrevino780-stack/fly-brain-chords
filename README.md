@@ -50,6 +50,19 @@ The differences are too small to mean anything: one strum is worth about 2%. The
 
 I haven't tested these explanations yet.
 
+## Experiment 2: who recognizes the chord first?
+
+*Prediction and plan, written before running it (December 25, 2026).*
+
+**My prediction:** the fly's wiring gets it first, then random wiring, and finally no fly.
+
+**The plan:** each strum is played to every version one small slice at a time. After each slice, every version guesses the chord. The one that needs the least sound wins.
+
+- Same 60 training strums, 44 test strums and 10 random wirings as before.
+- "No fly" uses the average of everything it has heard so far, so it has a memory too.
+- Tested with no noise and with noise at 8x the guitar's volume.
+- Score: how much sound each version needs to reach, and stay above, 90% correct with no noise and 70% correct with noise.
+
 ## What I learned
 
 I thought the fly was going to make a big difference, like getting 100% while the others got around 80%. It was honestly frustrating when the three lines came out the same. But it also amazed me that a simple model, which is just math, could do as well as one using the wiring of 2,000 real fly neurons.
